@@ -1,0 +1,88 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(217, 54%, 11%);
+  display: flex;
+  font-family: Outfit;
+  justify-content: center;
+  align-items: center;
+  height: 100dvh;
+}
+
+.image {
+ height: 100%; 
+ width: 100%;
+  border-radius: 20px;
+}
+.image2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3em;
+}
+.equilibrum {
+  background-color: hsl(216, 50%, 16%);
+  width: 300px;
+  border-radius: 20px;
+  padding: 1em;
+}
+
+.colorEQ {
+  color: white;
+  padding: 20px 0px;
+  font-size: 18px;
+
+}
+
+.image-div{
+  width:100% ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.paragraphs{
+  color: hsl(215, 51%, 70%);
+   font-size: 18px ;
+  }
+  
+.eth {
+  gap: 0.3em;
+}
+  
+.flex1, .eth{
+  display: flex;
+  align-items: center;
+  width: 50%;
+}
+.flex2{
+  display: flex;
+  width: 100%;
+  padding-top: 12px;
+}
+.num {
+  color: hsl(178, 100%, 50%);
+  font-weight: 600;
+}
+.divider{
+border: none;
+height: 0.2px;
+background: grey;
+width: 90%;
+margin: 16px auto;
+}
+.lastflex{
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  
+}
+.avatar img{
+  width: 30px;
+  border: 1px solid white;
+  border-radius: 20px;
+}
